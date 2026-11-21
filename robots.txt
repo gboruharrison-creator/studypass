@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /og-image.html
+Disallow: /files/
+
+Sitemap: https://studypass.co/sitemap.xml

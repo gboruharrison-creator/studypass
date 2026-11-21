@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2313432D'/><circle cx='16' cy='16' r='12' fill='none' stroke='%232EBF72' stroke-width='1' stroke-dasharray='2.5 1.8'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='white' text-anchor='middle' font-style='italic'>S</text></svg>">
+  <meta name="description" content="Contact StudyPass — WhatsApp, email, or book a free 15-minute call. We respond to every message within 24 hours." />
+  <meta property="og:title" content="Contact StudyPass — We Reply Within 24 Hours" />
+  <meta property="og:description" content="WhatsApp, email, or book a free 15-minute call. Italy-based. We reply within 24 hours." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="StudyPass" />
+  <meta property="og:image" content="https://studypass.co/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@studypassco" />
+  <title>Contact — StudyPass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .quiz-wrap{margin-top:2rem}
+    .quiz-progress{height:3px;background:#e8e4de;border-radius:2px;margin-bottom:.5rem}
+    .quiz-progress-bar{height:100%;background:var(--forest);border-radius:2px;transition:width .3s}
+    .quiz-progress-label{font-size:.8125rem;color:var(--ink-40);margin-bottom:1.75rem}
+    .quiz-step{display:none}
+    .quiz-step.active{display:block}
+    .quiz-question{font-family:var(--serif);font-size:1.1875rem;font-weight:400;color:var(--ink);margin-bottom:1.25rem;line-height:1.4}
+    .quiz-options{display:flex;flex-wrap:wrap;gap:.625rem}
+    .quiz-opt{background:#fff;border:1.5px solid #ddd;padding:.625rem 1.25rem;font-size:.9375rem;font-family:inherit;cursor:pointer;transition:border-color .15s,background .15s,color .15s;line-height:1.3}
+    .quiz-opt:hover{border-color:var(--forest);color:var(--forest)}
+    .quiz-opt.selected{background:var(--forest);color:#fff;border-color:var(--forest)}
+    .quiz-email-fields{display:flex;gap:.625rem;flex-wrap:wrap;margin-bottom:1rem;margin-top:1.25rem}
+    .quiz-email-fields .q-input{border:1px solid #ccc;padding:.75rem 1rem;font-size:.9375rem;font-family:inherit;outline:none;flex:1;min-width:160px}
+    .quiz-email-fields .q-input:focus{border-color:var(--forest)}
+    #quiz-result{background:var(--cream);padding:2rem;border-left:4px solid var(--forest);margin-top:1rem;display:none}
+    #quiz-result-text{font-size:1.0625rem;line-height:1.7;color:var(--ink);margin-bottom:1.25rem}
+    #quiz-urgency{background:rgba(220,100,0,.08);border:1px solid rgba(220,100,0,.25);padding:.875rem 1rem;font-size:.9375rem;color:#7a3c00;margin-bottom:1.25rem;display:none}
+  </style>
+</head>
+<body class="page-body">
+<section class="hero-light">
+  <div class="container">
+    <div class="hero-light-inner" style="max-width:580px;">
+      <span class="eyebrow">Contact</span>
+      <h1>Get in touch.</h1>
+      <p class="lead">Whatever your situation — whether you are planning to come, just arrived, or have been in Italy for years — we reply within 24 hours. No bots, no ticket systems, a real person who has been through this process reads your message.</p>
+    </div>
+  </div>
+</section>
+<div class="form-success" id="form-success" style="margin:2rem auto;max-width:720px;padding:0 2rem;">
+  <p>Message sent — we will reply within 24 hours. For faster response, message us on WhatsApp.</p>
+</div>
+<section class="section-white">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Reach us</span><h2>Three ways to get in touch.</h2></div>
+    <div class="contact-methods">
+      <div class="contact-card">
+        <div class="contact-card-icon contact-card-icon-wa">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 1.667C5.4 1.667 1.667 5.4 1.667 10c0 1.5.4 2.9 1.1 4.1L1.667 18.333l4.3-1.1A8.25 8.25 0 0010 18.333c4.6 0 8.333-3.733 8.333-8.333S14.6 1.667 10 1.667z" stroke="#25D366" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>WhatsApp</h3>
+        <span class="contact-card-handle">+39 351 754 6455</span>
+        <p>Fastest response. We're typically online 9am–9pm Italy time. Weekday and weekend responses during active intake periods.</p>
+        <a class="btn btn-wa btn-full" href="https://wa.me/393517546455?text=Hi%2C+I%27d+like+to+get+in+touch+with+StudyPass" target="_blank" rel="noopener">Message on WhatsApp &rarr;</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon contact-card-icon-email">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2" stroke="var(--forest)" stroke-width="1.4"/><path d="M2 6l8 6 8-6" stroke="var(--forest)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Email</h3>
+        <span class="contact-card-handle">admin@studypass.co</span>
+        <p>For detailed enquiries and document reviews. We respond within 24 hours on working days. Best for situations that require a written record.</p>
+        <a class="btn btn-outline btn-full" href="mailto:admin@studypass.co">Send an email &rarr;</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon contact-card-icon-cal">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="3" width="16" height="13" rx="2" stroke="var(--gold)" stroke-width="1.4"/><path d="M14 9l4-2.5v7L14 11" stroke="var(--gold)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Video Call</h3>
+        <span class="contact-card-handle">Google Meet</span>
+        <p>Book a free 15-minute Google Meet consultation. Message us on WhatsApp to arrange a time — we will confirm the slot and send you a Google Meet link.</p>
+        <a class="btn btn-wa btn-full" href="https://wa.me/393517546455?text=Hi%2C%20I%27d%20like%20to%20book%20a%20free%2015-minute%20consultation%20with%20StudyPass" target="_blank" rel="noopener">Book via WhatsApp &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-cream">
+  <div class="container" style="max-width:720px;">
+    <div class="sh"><span class="eyebrow">Free eligibility check</span><h2>Check your Italy eligibility — 60 seconds.</h2></div>
+    <div id="sp-quiz" class="quiz-wrap">
+      <div class="quiz-progress"><div class="quiz-progress-bar" id="qpb" style="width:20%"></div></div>
+      <p class="quiz-progress-label" id="qpl">Step 1 of 5</p>
+      <div class="quiz-step active" data-step="1">
+        <p class="quiz-question">What degree are you applying for?</p>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-q="degree" data-v="Bachelor's">Bachelor's</button>
+          <button class="quiz-opt" data-q="degree" data-v="Master's">Master's</button>
+          <button class="quiz-opt" data-q="degree" data-v="Language course">Language course</button>
+          <button class="quiz-opt" data-q="degree" data-v="Not sure yet">Not sure yet</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="2">
+        <p class="quiz-question">What is your current qualification?</p>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-q="qualification" data-v="WAEC/SSCE only">WAEC / SSCE only</button>
+          <button class="quiz-opt" data-q="qualification" data-v="OND/HND">OND / HND</button>
+          <button class="quiz-opt" data-q="qualification" data-v="Bachelor's degree">Bachelor's degree</button>
+          <button class="quiz-opt" data-q="qualification" data-v="Master's degree">Master's degree</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="3">
+        <p class="quiz-question">When do you want to start?</p>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-q="intake" data-v="September 2026">September 2026</button>
+          <button class="quiz-opt" data-q="intake" data-v="January 2027">January 2027</button>
+          <button class="quiz-opt" data-q="intake" data-v="September 2027">September 2027</button>
+          <button class="quiz-opt" data-q="intake" data-v="Just researching">Just researching</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="4">
+        <p class="quiz-question">What is your biggest concern?</p>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-q="concern" data-v="Visa rejection">Visa rejection</button>
+          <button class="quiz-opt" data-q="concern" data-v="Scholarship eligibility">Scholarship eligibility</button>
+          <button class="quiz-opt" data-q="concern" data-v="Document preparation">Document preparation</button>
+          <button class="quiz-opt" data-q="concern" data-v="Finding the right school">Finding the right school</button>
+          <button class="quiz-opt" data-q="concern" data-v="Cost">Cost</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="5">
+        <p class="quiz-question">Almost done. What&rsquo;s your first name?</p>
+        <form id="quiz-form">
+          <input type="hidden" name="_subject" value="New lead — Eligibility Quiz" />
+          <input type="hidden" name="source" value="eligibility-quiz" />
+          <input type="hidden" name="_next" value="" />
+          <input type="hidden" id="q-degree" name="degree" value="" />
+          <input type="hidden" id="q-qualification" name="qualification" value="" />
+          <input type="hidden" id="q-intake" name="intake" value="" />
+          <input type="hidden" id="q-concern" name="concern" value="" />
+          <div class="quiz-email-fields">
+            <input class="q-input" name="name" type="text" placeholder="Your first name (optional)" />
+          </div>
+          <button class="btn btn-primary" type="submit">Show my result &rarr;</button>
+        </form>
+      </div>
+      <div id="quiz-result">
+        <p id="quiz-result-text"></p>
+        <div id="quiz-urgency">&#9888; The Universitaly window for September 2026 closes in April. You need to start your document preparation immediately.</div>
+        <a id="quiz-wa" class="btn btn-primary btn-lg" style="margin-top:1rem;display:inline-block" href="https://wa.me/393517546455" target="_blank" rel="noopener">Send my answers to an advisor on WhatsApp &rarr;</a>
+        <p style="font-size:.875rem;color:var(--ink-70);margin-top:.875rem;">Free first reply. Or <a href="https://wa.me/393517546455?text=Hi%20StudyPass%2C%20I%E2%80%99d%20like%20to%20get%20the%20Nigeria%20%E2%86%92%20Italy%20University%20Guide%20%28%E2%82%AC35%29." target="_blank" rel="noopener" style="color:var(--green)">order the full guide (&euro;35)</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-cream">
+  <div class="container" style="max-width:720px;">
+    <div class="sh"><span class="eyebrow">General enquiry</span><h2>Tell us what you need.</h2><p class="lead">Fill this in and we&rsquo;ll open WhatsApp with your message ready to send. We reply within 24 hours.</p></div>
+    <div class="form-wrap">
+      <form action="https://formspree.io/f/xaqkzqyz" method="POST" data-validate>
+        <input type="hidden" name="_subject" value="New enquiry — StudyPass contact form" />
+        <input type="hidden" name="_next" value="https://studypass.co/contact.html?sent=true" />
+        <div class="form-field"><label class="form-label" for="ct-name">Full name <span class="req">*</span></label><input class="form-input" id="ct-name" name="name" type="text" placeholder="Your full name" data-required="Please enter your name." /></div>
+        <div class="form-field"><label class="form-label" for="ct-email">Email address <span class="req">*</span></label><input class="form-input" id="ct-email" name="email" type="email" placeholder="you@example.com" data-required="Please enter your email." data-email /></div>
+        <div class="form-field"><label class="form-label" for="ct-whatsapp">WhatsApp number</label><input class="form-input" id="ct-whatsapp" name="whatsapp" type="tel" placeholder="+234 or +39 number" /></div>
+        <div class="form-field"><label class="form-label" for="ct-subject">What do you need help with? <span class="req">*</span></label>
+          <select class="form-select" id="ct-subject" name="subject" data-required="Please select a subject.">
+            <option value="">Select subject</option>
+            <option>The guide</option><option>Visa &amp; Embassy Escort Pass</option><option>Post-Arrival Settlement Package</option><option>Annual Compliance Pass</option><option>Full End-to-End Elite VIP Pass</option><option>General question</option>
+          </select>
+        </div>
+        <div class="form-field"><label class="form-label" for="ct-message">Message <span class="req">*</span></label><textarea class="form-textarea" id="ct-message" name="message" placeholder="Tell us what you'd like to know or get help with..." style="min-height:160px;" data-required="Please write your message."></textarea></div>
+        <div class="form-submit-row">
+          <button class="btn btn-primary btn-full" type="submit">Send message &rarr;</button>
+          <p class="form-note">Response time: within 24 hours &middot; All enquiries confidential &middot; Italy time zone (CET/CEST)</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<script src="js/main.js"></script>
+<script>
+(function () {
+  var answers = {};
+  var current = 1;
+  function showStep(n) {
+    document.querySelectorAll('#sp-quiz .quiz-step').forEach(function (el) { el.classList.toggle('active', parseInt(el.dataset.step) === n); });
+    current = n;
+    document.getElementById('qpb').style.width = (n / 5 * 100) + '%';
+    document.getElementById('qpl').textContent = 'Step ' + n + ' of 5';
+  }
+  document.querySelectorAll('#sp-quiz .quiz-opt').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      answers[this.dataset.q] = this.dataset.v;
+      this.closest('.quiz-options').querySelectorAll('.quiz-opt').forEach(function (b) { b.classList.remove('selected'); });
+      this.classList.add('selected');
+      var next = current + 1;
+      setTimeout(function () { showStep(next); }, 320);
+    });
+  });
+  var qf = document.getElementById('quiz-form');
+  if (!qf) return;
+  qf.addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('q-degree').value = answers.degree || '';
+    document.getElementById('q-qualification').value = answers.qualification || '';
+    document.getElementById('q-intake').value = answers.intake || '';
+    document.getElementById('q-concern').value = answers.concern || '';
+    var data = {};
+    new FormData(qf).forEach(function (v, k) { data[k] = v; });
+    try { fetch('https://formspree.io/f/xaqkzqyz', { method: 'POST', keepalive: true, headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(data) }).catch(function () {}); } catch (err) {}
+    var name = (data.name || '').trim();
+    var msg = 'Hi StudyPass' + (name ? ', I\u2019m ' + name : '') + '. I took the eligibility quiz:\n' +
+      'Degree: ' + (answers.degree || '-') + '\n' +
+      'Current qualification: ' + (answers.qualification || '-') + '\n' +
+      'Intake: ' + (answers.intake || '-') + '\n' +
+      'Main concern: ' + (answers.concern || '-') + '\n\n' +
+      'What should my next steps be?';
+    document.getElementById('quiz-wa').href = 'https://wa.me/393517546455?text=' + encodeURIComponent(msg);
+    showResult(answers);
+  });
+  function showResult(a) {
+    var text;
+    if (a.degree === "Bachelor's" && a.qualification === 'WAEC/SSCE only') { text = 'You are eligible to apply. You will need your WAEC certificate, a Europass CV, a motivational letter, and English proficiency proof. The guide covers your exact document list.'; }
+    else if (a.degree === "Master's" && a.qualification === "Bachelor's degree") { text = "You are well-positioned. With a Bachelor’s degree you can apply to 1,250+ English-taught Master’s programmes. The main challenge is your CIMEA authentication — the guide explains which route to take."; }
+    else if (a.degree === "Master's") { text = "You are well-positioned for Italian Master’s programmes. With over 1,250 English-taught options, the key challenge is your CIMEA document authentication. The guide explains exactly which route applies to your qualifications."; }
+    else if (a.degree === 'Language course') { text = "Language courses have a streamlined application process with fewer document requirements. The key steps are enrolling through the institute directly and obtaining the correct visa category. The guide covers the full process."; }
+    else { text = "You are eligible to apply to Italian public universities. Your next step is confirming your document legalisation chain — your secondary or post-secondary certificates through the correct authentication route for your country. The guide covers every applicant scenario in detail."; }
+    document.getElementById('quiz-result-text').textContent = text;
+    if (a.intake === 'September 2026') { document.getElementById('quiz-urgency').style.display = 'block'; }
+    document.querySelectorAll('#sp-quiz .quiz-step').forEach(function (el) { el.style.display = 'none'; });
+    document.getElementById('qpb').parentElement.style.display = 'none';
+    document.getElementById('qpl').style.display = 'none';
+    document.getElementById('quiz-result').style.display = 'block';
+  }
+})();
+</script>
+</body>
+</html>

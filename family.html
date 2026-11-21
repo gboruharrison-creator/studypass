@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2313432D'/><circle cx='16' cy='16' r='12' fill='none' stroke='%232EBF72' stroke-width='1' stroke-dasharray='2.5 1.8'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='white' text-anchor='middle' font-style='italic'>S</text></svg>">
+  <meta name="description" content="Family reunification, ISEE declaration and school enrollment in Italy. All nationalities. English support." />
+  <title>Family &amp; Settlement — StudyPass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>.product-grid > .product-card { scroll-margin-top: 80px; }</style>
+</head>
+<body>
+<section class="hero-dark">
+  <div class="container"><div class="hero-dark-inner">
+    <span class="hero-pill"><span style="width:6px;height:6px;border-radius:50%;background:var(--green-b);flex-shrink:0;"></span>Family &amp; Settlement</span>
+    <h1>Bring your family to Italy. <em>Do it right the first time.</em></h1>
+    <p class="lead">Income thresholds, housing certificates, ISEE declarations, and school enrollment — get any one wrong and the process stalls.</p>
+    <div class="hero-actions">
+      <a class="btn btn-white btn-lg" href="#book">Book this service</a>
+      <a class="btn btn-ghost btn-lg" href="https://wa.me/393517546455?text=Hi%2C+I%27d+like+to+ask+about+bringing+my+family+to+Italy" target="_blank" rel="noopener">WhatsApp us first</a>
+    </div>
+  </div></div>
+</section>
+<section class="section-white">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Three services</span><h2>Family, income, and school — handled.</h2></div>
+    <div class="product-grid">
+      <div class="product-card" id="reunification">
+        <span class="product-card-eyebrow">Family</span><h3>Family Reunification</h3>
+        <p class="product-card-price">€400</p>
+        <ul class="product-card-list"><li>Eligibility &amp; income verification</li><li>Housing certificate coordination</li><li>Nulla osta and visa filing</li></ul>
+        <a class="btn btn-white btn-full" href="#book">Book — €400 →</a>
+      </div>
+      <div class="product-card" id="isee">
+        <span class="product-card-eyebrow">Income</span><h3>ISEE Declaration</h3>
+        <p class="product-card-price">€60</p>
+        <ul class="product-card-list"><li>ISEE / ISEE Parificato prepared</li><li>CAF appointment coordinated</li><li>Document checklist for your household</li></ul>
+        <a class="btn btn-white btn-full" href="#book">Book — €60 →</a>
+      </div>
+      <div class="product-card" id="school">
+        <span class="product-card-eyebrow">Children</span><h3>School Enrollment</h3>
+        <p class="product-card-price">€50</p>
+        <ul class="product-card-list"><li>School district &amp; grade placement guidance</li><li>Enrollment paperwork prepared</li><li>Document translation coordination</li></ul>
+        <a class="btn btn-white btn-full" href="#book">Book — €50 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-cream" id="book">
+  <div class="container" style="max-width:720px;">
+    <div class="sh"><span class="eyebrow">Book a service</span><h2>Start your family &amp; settlement application.</h2></div>
+    <div class="form-wrap">
+      <form action="https://formspree.io/f/xaqkzqyz" method="POST" data-validate>
+        <input type="hidden" name="_subject" value="New booking — Family & Settlement" />
+        <div class="form-field"><label class="form-label" for="fm-name">Full name <span class="req">*</span></label><input class="form-input" id="fm-name" name="name" type="text" placeholder="Your full name" data-required="Please enter your name." /></div>
+        <div class="form-field"><label class="form-label" for="fm-email">Email address <span class="req">*</span></label><input class="form-input" id="fm-email" name="email" type="email" placeholder="you@example.com" data-required="Please enter your email." data-email /></div>
+        <div class="form-field"><label class="form-label" for="fm-whatsapp">WhatsApp number <span class="req">*</span></label><input class="form-input" id="fm-whatsapp" name="whatsapp" type="tel" placeholder="+39 or home country number" data-required="Please enter your WhatsApp number." /></div>
+        <div class="form-field"><label class="form-label" for="fm-service">Which service do you need? <span class="req">*</span></label>
+          <select class="form-select" id="fm-service" name="service_needed" data-required="Please select a service.">
+            <option value="">Select service</option><option>Family reunification (€400)</option><option>ISEE declaration (€60)</option><option>School enrollment (€50)</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-field"><label class="form-label" for="fm-concern">Main concern <span class="req">*</span></label><textarea class="form-textarea" id="fm-concern" name="main_concern" placeholder="Income, housing, timeline, school placement..." data-required="Please tell us your main concern."></textarea></div>
+        <div class="form-submit-row"><button class="btn btn-primary btn-full" type="submit">Submit booking request →</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+<script src="js/main.js"></script>
+</body></html>
