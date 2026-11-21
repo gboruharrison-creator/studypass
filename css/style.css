@@ -329,6 +329,9 @@ p.lead {
   margin-left: auto;
 }
 
+/* Phones: the burger menu carries "Get help now"; keep the header to logo, WhatsApp and menu */
+.nav-right .btn { display: none; }
+
 .nav-wa {
   font-size: 0.875rem;
   font-weight: 500;
