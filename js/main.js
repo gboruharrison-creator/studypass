@@ -45,7 +45,7 @@
         '<a href="/about">About</a>' +
       '</div>' +
       '<div class="nav-right">' +
-        '<a class="nav-wa" href="https://wa.me/393517546455" target="_blank" rel="noopener">WhatsApp</a>' +
+        '<a class="nav-wa" href="https://wa.me/393517546455?text=' + encodeURIComponent('Hi StudyPass, I have a question.') + '" target="_blank" rel="noopener">WhatsApp</a>' +
         '<a class="btn btn-primary btn-sm" href="/contact">Get help now →</a>' +
       '</div>' +
       '<button class="nav-burger" id="nav-burger" aria-expanded="false" aria-label="Open menu">' +
@@ -76,7 +76,7 @@
         '<a href="/contact">Contact</a>' +
       '</div>' +
       '<div class="nav-overlay-actions container">' +
-        '<a class="nav-wa-large" href="https://wa.me/393517546455" target="_blank" rel="noopener">WhatsApp us →</a>' +
+        '<a class="nav-wa-large" href="https://wa.me/393517546455?text=' + encodeURIComponent('Hi StudyPass, I have a question.') + '" target="_blank" rel="noopener">WhatsApp us →</a>' +
         '<a class="btn btn-primary btn-full" href="/contact">Get help now →</a>' +
       '</div>' +
     '</div>' +
@@ -115,8 +115,8 @@
     '<div class="footer-bottom">' +
       '<div class="container">' +
         '<div class="footer-bottom-inner">' +
-          '<span>© 2025 StudyPass · studypass.co</span>' +
-          '<span><a href="mailto:admin@studypass.co">admin@studypass.co</a> · +39 351 754 6455</span>' +
+          '<span>© ' + new Date().getFullYear() + ' StudyPass · studypass.co</span>' +
+          '<span><a href="https://wa.me/393517546455?text=' + encodeURIComponent('Hi StudyPass, I have a question.') + '" target="_blank" rel="noopener">WhatsApp +39 351 754 6455</a></span>' +
           '<span><a href="#">Privacy</a> · <a href="#">Terms</a></span>' +
         '</div>' +
       '</div>' +
@@ -407,9 +407,9 @@ function sendFormToWhatsApp(form) {
 }
 
 (function () {
-  /* Booking forms: WhatsApp is the main action, email optional */
+  /* Booking forms: WhatsApp is the main action */
   document.querySelectorAll('form[data-validate]').forEach(function (form) {
-    form.querySelectorAll('input[type="email"], input[name="whatsapp"]').forEach(function (f) {
+    form.querySelectorAll('input[name="whatsapp"]').forEach(function (f) {
       f.removeAttribute('data-required');
       var lab = form.querySelector('label[for="' + f.id + '"]');
       if (lab) {
@@ -501,7 +501,6 @@ function sendFormToWhatsApp(form) {
         '<a id="sp-wa-cta" target="_blank" rel="noopener" href="' + spWaLink('Hi StudyPass, please send me the free 2026/27 Italy deadline calendar.') + '">Send it to me on WhatsApp &rarr;</a>' +
         '<p class="sp-note">Opens WhatsApp with a message ready &mdash; just press send.</p>' +
       '</div>' +
-      '<div id="sp-success"><p>Check your inbox — the calendar is on its way.</p></div>' +
     '</div>';
   document.body.appendChild(el);
 

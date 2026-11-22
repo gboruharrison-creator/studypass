@@ -1339,6 +1339,7 @@ p.lead {
   }
 
   .contact-methods { grid-template-columns: repeat(3, 1fr); }
+  .contact-methods-2 { grid-template-columns: repeat(2, 1fr); max-width: 52rem; }
   .product-grid { grid-template-columns: repeat(3, 1fr); }
 
   .hero-split-inner   { grid-template-columns: 1.1fr 0.9fr; gap: 5rem; }
