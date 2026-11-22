@@ -20,6 +20,7 @@
           '<a href="/coming-to-italy">Coming to Italy</a>' +
           '<div class="nav-dropdown-menu">' +
             '<a href="/guide">University Study</a>' +
+            '<a href="/school-finder">Free School Finder</a>' +
             '<a href="/work-relocation">Work Visa</a>' +
             '<a href="/vocational">Vocational Route</a>' +
             '<a href="/family">Family Arrival</a>' +
@@ -57,6 +58,7 @@
         '<span class="nav-overlay-group">Coming to Italy</span>' +
         '<a href="/coming-to-italy">Overview</a>' +
         '<a href="/guide">University Study</a>' +
+        '<a href="/school-finder">Free School Finder</a>' +
         '<a href="/work-relocation">Work Visa</a>' +
         '<a href="/vocational">Vocational Route</a>' +
         '<a href="/family">Family Arrival</a>' +
