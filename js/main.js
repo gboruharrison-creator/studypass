@@ -40,7 +40,8 @@
           '<div class="nav-dropdown-menu">' +
             '<a href="/cv">Europass CV</a>' +
             '<a href="/guide">Guides</a>' +
-            '<a href="/legalization">Legalization &amp; Translation</a>' +
+            '<a href="/legalization">Legalization</a>' +
+            '<a href="/translation">Certified Translation</a>' +
           '</div>' +
         '</div>' +
         '<a href="/about">About</a>' +
@@ -71,7 +72,8 @@
         '<span class="nav-overlay-group">Documents &amp; CV</span>' +
         '<a href="/cv">Europass CV</a>' +
         '<a href="/guide">Guides</a>' +
-        '<a href="/legalization">Legalization &amp; Translation</a>' +
+        '<a href="/legalization">Legalization</a>' +
+        '<a href="/translation">Certified Translation</a>' +
         '<span class="nav-overlay-group">More</span>' +
         '<a href="/about">About</a>' +
         '<a href="/faq">FAQ</a>' +
