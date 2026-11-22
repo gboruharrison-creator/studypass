@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2313432D'/><circle cx='16' cy='16' r='12' fill='none' stroke='%232EBF72' stroke-width='1' stroke-dasharray='2.5 1.8'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='white' text-anchor='middle' font-style='italic'>S</text></svg>">
-  <meta name="description" content="Free School Finder: answer 8 quick questions and get 5 Italian universities, business schools or ITS Academies that match your level, field, language and budget — with fees and official links." />
+  <meta name="description" content="Free School Finder: answer 8 quick questions and get 5 Italian universities, business schools or ITS Academies that match your level, field and language — with fees and official links." />
   <meta property="og:title" content="Free Italy School Finder — StudyPass" />
   <meta property="og:description" content="8 questions, 60 seconds: get 5 matching Italian universities, business schools or ITS Academies with fees and official links. Free." />
   <meta property="og:type" content="website" />
@@ -108,7 +108,7 @@
   <div class="container">
     <span class="eyebrow">Free School Finder</span>
     <h1>Find your school in Italy <em>in 60 seconds.</em></h1>
-    <p class="lead">Answer 8 quick questions. Get 5 universities, business schools or ITS Academies that match your level, field, language and budget &mdash; with fees and official links. Free.</p>
+    <p class="lead">Answer 8 quick questions. Get 5 universities, business schools or ITS Academies that match your level, field and language &mdash; with fees and official links. Free.</p>
     <div class="sf-pills"><span>Public universities</span><span>Private universities</span><span>Business schools &amp; MBA</span><span>Medicine in English</span><span>ITS Academies</span></div>
   </div>
 </section>
@@ -141,7 +141,7 @@
      type: public | private | bschool | its | imat
      levels: bachelor, master, mba, medicine, its
      fields: business, economics, engineering, computer, architecture, design, medicine, science, social, law, psychology, humanities, agriculture
-     fee: annual band in EUR [min, max] for budget matching; feeText is what we show */
+     fee: annual band in EUR [min, max] for reference; feeText is what we show */
   var SCHOOLS = [
     { id: 'polimi', name: 'Politecnico di Milano', city: 'Milan', region: 'north', type: 'public', lang: ['en', 'it'],
       levels: ['bachelor', 'master'], fields: ['engineering', 'architecture', 'design', 'computer'],
@@ -243,11 +243,6 @@
       ['en', '🇬🇧', 'English', 'Most international students choose this'],
       ['it', '🇮🇹', 'Italian', 'Usually needs Italian level B2'],
       ['any', '✌️', 'Either is fine']] },
-    { key: 'budget', q: 'Tuition budget per year?', hint: 'Tuition only — living costs are separate.', opts: [
-      ['low', '🟢', 'Under €2,000', 'Public universities, ITS'],
-      ['mid', '🟡', '€2,000 – €5,000'],
-      ['high', '🟠', '€5,000 – €20,000', 'Includes most private universities'],
-      ['top', '🔵', 'Over €20,000', 'Business schools & MBA']] },
     { key: 'region', q: 'Where in Italy?', opts: [
       ['north', '🏔️', 'North', 'Milan, Turin, Bologna, Padua…'],
       ['centre', '🏛️', 'Centre', 'Rome and nearby'],
@@ -314,10 +309,9 @@
     render();
   };
 
-  var BUDGET = { low: [0, 2000], mid: [2000, 5000], high: [5000, 20000], top: [20000, 100000] };
 
   function match() {
-    var lvl = answers.level, f = answers.field, b = BUDGET[answers.budget] || [0, 1e6];
+    var lvl = answers.level, f = answers.field;
     var list = SCHOOLS.map(function (s) {
       var sc = 0;
       if (s.levels.indexOf(lvl) === -1) return null;
@@ -326,12 +320,8 @@
       if (fl.indexOf(f) > -1) sc += 5; else if (lvl === 'its' || lvl === 'medicine') sc += 1; else sc -= 3;
       if (answers.lang === 'en' && s.lang.indexOf('en') === -1) return null;
       if (answers.lang === 'it' && s.type === 'bschool') sc -= 2;
-      // budget: school's minimum must be reachable
-      if (s.fee[0] <= b[1]) sc += 3; else sc -= 6;
-      if (s.fee[1] <= b[1]) sc += 1;
       if (answers.region !== 'any' && s.region !== 'any') sc += s.region === answers.region ? 2 : 0;
       if (s.id === 'imat') sc += 4;
-      if (s.type === 'public' && answers.budget === 'low') sc += 1;
       return { s: s, sc: sc, fit: fl.indexOf(f) > -1 };
     }).filter(Boolean).sort(function (a, b2) { return b2.sc - a.sc; });
     var fits = list.filter(function (x) { return x.fit; });
@@ -344,7 +334,6 @@
     if (answers.intake === '2027') hot += 2; else if (answers.intake === '2028') hot += 1;
     if (answers.english === 'yes') hot += 2; else if (answers.english === 'planned') hot += 1;
     if (answers.grades === 'strong') hot += 1;
-    if (answers.budget === 'high' || answers.budget === 'top') hot += 1;
     return hot >= 4 ? 'HOT' : hot >= 2 ? 'WARM' : 'COLD';
   }
 
@@ -367,7 +356,6 @@
       'Level: ' + label('level') + '\n' +
       'Field: ' + label('field') + '\n' +
       'Language: ' + label('lang') + '\n' +
-      'Budget: ' + label('budget') + '\n' +
       'Region: ' + label('region') + '\n' +
       'Start: ' + label('intake') + '\n' +
       'Grades: ' + label('grades') + '\n' +
@@ -383,7 +371,7 @@
       var hl = s.hl[answers.level] || s.hl.master || s.hl.bachelor || '';
       var link = s.url.charAt(0) === '/' ? '<a href="' + s.url + '">Read our guide &rarr;</a>' : '<a href="' + s.url + '" target="_blank" rel="noopener">Official site &rarr;</a>';
       return '<div class="sf-school"><div class="sf-school-top"><div><h3>' + s.name + '</h3><div class="sf-meta">' + s.city + '</div></div><span class="sf-type ' + cls + '">' + typeLbl + '</span></div>' +
-        (s.fee[0] > (BUDGET[answers.budget] || [0, 1e9])[1] ? '<p class="sf-meta" style="color:var(--gold);margin-top:.5rem;">Above your budget — worth it only with a fee waiver or scholarship.</p>' : '') + '<p class="sf-hl">' + hl + '</p><div class="sf-row"><span><b>Fees:</b> ' + s.feeText + '</span>' + link + '</div></div>';
+        '<p class="sf-hl">' + hl + '</p><div class="sf-row"><span><b>Fees:</b> ' + s.feeText + '</span>' + link + '</div></div>';
     }).join('');
 
     var route = answers.level === 'its'
@@ -398,11 +386,11 @@
 
     var html =
       '<div class="sf-res-head"><span class="eyebrow">Your Italy Study Snapshot' + (nm ? ' · ' + esc(nm) : '') + '</span><h2>' + (picks.length === 1 ? 'Your best-fit route.' : picks.length + ' schools that fit you.') + '</h2>' +
-      '<div class="sf-tags"><span>' + label('level') + '</span><span>' + label('field') + '</span><span>' + label('lang') + '</span><span>' + label('budget') + '</span><span>' + label('intake') + '</span></div></div>' +
+      '<div class="sf-tags"><span>' + label('level') + '</span><span>' + label('field') + '</span><span>' + label('lang') +  + '</span><span>' + label('intake') + '</span></div></div>' +
       cards +
       '<div class="sf-block"><h4>Your route, step by step</h4><ol>' + route + '</ol></div>' +
       '<div class="sf-block"><h4>Documents you’ll need</h4><ul><li>Passport (valid for the whole stay)</li><li>Certificates and transcripts — legalized and translated into Italian. <a href="/legalization">We handle legalization &rarr;</a></li><li>Declaration of Value or CIMEA statement</li><li>English test certificate (or Italian, for Italian-taught courses)</li><li>Proof of funds and accommodation for the visa</li></ul></div>' +
-      '<div class="sf-upsell"><span class="eyebrow">Next step</span><h3>Your Personal Shortlist</h3><p>This snapshot is general. Your Personal Shortlist is checked against <em>your</em> grades, budget and deadlines by someone in Italy.</p>' +
+      '<div class="sf-upsell"><span class="eyebrow">Next step</span><h3>Your Personal Shortlist</h3><p>This snapshot is general. Your Personal Shortlist is checked against <em>your</em> grades, goals and deadlines by someone in Italy.</p>' +
       '<ul><li>8–10 programmes you can realistically get into</li><li>Entry requirements and fees for each</li><li>Application calendar with every deadline</li><li>Scholarship plan (DSU, ISEE parificato, university awards)</li><li>Sent on WhatsApp within 48 hours</li></ul>' +
       '<div class="sf-price">€29<small>credited in full if you continue with our application service</small></div>' +
       '<div class="sf-actions">' + pay + '</div>' +
