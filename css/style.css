@@ -375,7 +375,8 @@ p.lead {
 .nav-overlay.open { transform: translateX(0); }
 
 .nav-overlay-inner {
-  padding: 2rem 0 4rem;
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
   display: flex;
   flex-direction: column;
 }
@@ -390,6 +391,20 @@ p.lead {
   transition: color 120ms ease, padding-left 220ms var(--ease);
 }
 .nav-overlay-inner a:hover { color: var(--forest); padding-left: 0.5rem; }
+.nav-overlay-group {
+  display: block;
+  margin-top: 1.75rem;
+  margin-bottom: 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green-m);
+}
+.nav-overlay-group:first-child { margin-top: 0.5rem; }
+.nav-overlay-inner a { font-size: 1.3125rem; padding: 0.8125rem 0; }
+.nav-overlay-actions { padding-bottom: 3rem; }
+body:has(.nav-overlay.open) #sp-wa-float { display: none; }
 
 .nav-overlay-actions {
   margin-top: 2rem;
