@@ -132,7 +132,7 @@
   'use strict';
   var WA = '393517546455';
   // Paste the Stripe payment link here once it exists. Empty = order the shortlist on WhatsApp.
-  var PAY_URL = '';
+  var PAY_URL = 'https://buy.stripe.com/bJedR8fzwc121Ei8ig2Ry00';
   var CHECKED = 'November 2026';
 
   var WA_SVG = '<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.7C5.1 9.9 10 5.1 16 5.1s10.9 4.8 10.9 10.7S22 26.4 16 26.4zm6-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>';
@@ -411,6 +411,7 @@
       '<p style="font-size:.8125rem;color:var(--ink-40);margin-top:.75rem;">Press send — we reply personally within 24 hours.</p></div>' +
       '<p class="sf-disclaim">Fees and programmes checked against official university pages in ' + CHECKED + '. They change every year — always confirm on the official site before applying. <button class="sf-restart" id="sf-restart" type="button">Start again</button></p>';
 
+    try { localStorage.setItem('sf_last', summary); localStorage.setItem('sf_tags', tags); } catch (e) {}
     var res = document.getElementById('sf-results');
     res.innerHTML = html; res.classList.add('on');
     document.getElementById('sf-quiz').style.display = 'none';
@@ -419,7 +420,23 @@
     try { if (window.gtag) window.gtag('event', 'school_finder_complete', { tag: tag, level: answers.level }); } catch (e) {}
   }
 
-  render();
+  var paid = new URLSearchParams(location.search).get('paid');
+  if (paid) {
+    var last = '', tg = '';
+    try { last = localStorage.getItem('sf_last') || ''; tg = localStorage.getItem('sf_tags') || ''; } catch (e) {}
+    var ref = paid.slice(-8);
+    var msg = '#PAID #SHORTLIST ' + tg + '\nHi StudyPass, I just paid €29 for the Personal School Shortlist (ref ' + ref + ').' + (last ? '\n' + last : '');
+    document.getElementById('sf-quiz').style.display = 'none';
+    var r = document.getElementById('sf-results');
+    r.innerHTML = '<div class="sf-res-head"><span class="eyebrow">Payment received</span><h2>Thank you — one last step.</h2>' +
+      '<p style="color:var(--ink-70);max-width:34rem;margin:0 auto;">Send us your answers on WhatsApp so we can start your Personal Shortlist. It arrives within 48 hours.</p></div>' +
+      '<div class="sf-free"><a class="sf-wa" href="' + waLink(msg) + '" target="_blank" rel="noopener">' + WA_SVG + 'Send on WhatsApp to start</a>' +
+      '<p style="font-size:.8125rem;color:var(--ink-40);margin-top:.75rem;">Your payment reference: ' + esc(ref) + '. A receipt is on its way from Stripe.</p></div>';
+    r.classList.add('on');
+    try { if (window.history.replaceState) history.replaceState(null, '', location.pathname); } catch (e) {}
+  } else {
+    render();
+  }
 })();
 </script>
 <script src="js/main.js"></script>
