@@ -1,23 +1,10 @@
-# Clean URL rewrites
-/guide          /guide.html          200
-/services       /services.html       200
-/about          /about.html          200
-/faq            /faq.html            200
-/contact        /contact.html        200
-/visa           /visa-escort.html    200
-/visa-escort    /visa-escort.html    200
-/settlement     /settlement.html     200
-/vip            /vip.html            200
-/compliance     /compliance.html     200
-/checkout       /guide               302
-/thank-you      /                    302
-/thank-you-selar /                   302
-/work-relocation /work-relocation.html 200
-/vocational     /vocational.html     200
-/family-reunification /family-reunification.html 200
-/permesso       /permesso.html       200
-/cv             /cv.html             200
-/family         /family.html         200
-/citizenship    /citizenship.html    200
-/coming-to-italy /coming-to-italy.html 200
-/living-in-italy /living-in-italy.html 200
+# Cloudflare Pages already serves /page for page.html (and redirects /page.html -> /page),
+# so clean URLs need no rules here. Adding "/page /page.html 200" causes a redirect loop.
+
+# Short alias
+/visa             /visa-escort   301
+
+# Retired payment pages
+/checkout         /guide         302
+/thank-you        /              302
+/thank-you-selar  /              302
