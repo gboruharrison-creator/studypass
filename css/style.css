@@ -1362,3 +1362,82 @@ p.lead {
   }
   .product-grid-scroll .product-card { min-width: 78vw; flex: 0 0 auto; scroll-snap-align: start; }
 }
+
+
+/* ── Components restored (were referenced by pages but had no styles) ── */
+
+/* Numbered "what we handle" list */
+.deliverables { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 0.5px solid var(--ink-12); margin-top: 0.5rem; }
+.deliverable-item { display: grid; grid-template-columns: 3.25rem 1fr; gap: 1rem; padding: 1.5rem 0; border-bottom: 0.5px solid var(--ink-12); }
+.deliverable-num { font-family: var(--serif); font-style: italic; font-size: 1.625rem; line-height: 1; color: var(--green-m); padding-top: 0.125rem; }
+.deliverable-item h4 { font-size: 1.0625rem; font-weight: 500; color: var(--ink); margin-bottom: 0.375rem; }
+.deliverable-item p { font-size: 0.9375rem; color: var(--ink-70); line-height: 1.6; }
+@media (min-width: 768px) {
+  .deliverables { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+}
+
+/* Step-by-step timeline */
+.timeline { position: relative; margin-top: 0.5rem; padding-left: 2rem; }
+.timeline::before { content: ''; position: absolute; left: 6px; top: 0.5rem; bottom: 0.5rem; width: 1px; background: linear-gradient(var(--green-b), rgba(46,191,114,.15)); }
+.timeline-item { position: relative; padding-bottom: 2rem; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-dot { position: absolute; left: -2rem; top: 0.25rem; width: 13px; height: 13px; border-radius: 50%; background: var(--white); border: 2px solid var(--green-b); box-shadow: 0 0 0 4px var(--green-w); }
+.timeline-tag { display: inline-block; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-m); margin-bottom: 0.375rem; }
+.timeline-item h4 { font-size: 1.0625rem; font-weight: 500; color: var(--ink); margin-bottom: 0.375rem; }
+.timeline-item p { font-size: 0.9375rem; color: var(--ink-70); line-height: 1.65; }
+
+/* Product card extras */
+.product-card-ngn { font-family: var(--sans); font-size: 0.875rem; color: rgba(246,243,238,.55); font-weight: 300; }
+.product-card-featured { background: var(--green); outline: 2px solid var(--green-b); outline-offset: -2px; }
+
+/* Two-route comparison cards */
+.pair-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 0.5rem; }
+.pair-card { background: var(--white); border: 0.5px solid var(--ink-12); border-radius: 16px; padding: 2rem; box-shadow: var(--shadow-xs); display: flex; flex-direction: column; }
+.pair-card h3 { font-size: 1.5rem; margin-bottom: 0.375rem; }
+.pair-card-sub { font-size: 0.9375rem; color: var(--ink-70); margin-bottom: 1.25rem; }
+.pair-card .btn { align-self: flex-start; margin-top: auto; }
+.pair-card .guide-feature-list { margin-bottom: 1.5rem; }
+.pair-card-accent { border-color: var(--green-b); box-shadow: 0 0 0 1px var(--green-b), var(--shadow-sm); }
+@media (min-width: 768px) { .pair-grid { grid-template-columns: 1fr 1fr; } }
+
+/* Phase / milestone cards */
+.milestone-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 0.5rem; }
+.milestone-card { background: var(--white); border: 0.5px solid var(--ink-12); border-radius: 14px; padding: 1.625rem; display: flex; flex-direction: column; box-shadow: var(--shadow-xs); }
+.milestone-card h4 { font-size: 1.125rem; font-weight: 500; margin: 0.25rem 0 0.5rem; }
+.milestone-card p { font-size: 0.9375rem; color: var(--ink-70); line-height: 1.6; }
+.milestone-num { font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-m); }
+.milestone-price { font-family: var(--serif); font-size: 1.375rem; color: var(--forest) !important; margin-bottom: 0.625rem; }
+.milestone-price-usd { font-family: var(--sans); font-size: 0.8125rem; color: var(--ink-40); margin-left: 0.375rem; }
+.milestone-link { margin-top: auto; padding-top: 1rem; font-size: 0.875rem; font-weight: 500; color: var(--green); }
+.milestone-link:hover { color: var(--forest); }
+.milestone-card-accent { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+.milestone-card-accent h4, .milestone-card-accent .milestone-price { color: var(--cream) !important; }
+.milestone-card-accent p, .milestone-card-accent .milestone-price-usd { color: rgba(246,243,238,.7); }
+.milestone-card-accent .milestone-num, .milestone-card-accent .milestone-link { color: var(--green-b); }
+@media (min-width: 640px) { .milestone-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .milestone-grid { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); } }
+
+/* Tables */
+.table-wrap, .compare-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 0.5rem; border: 0.5px solid var(--ink-12); border-radius: 14px; background: var(--white); }
+.service-table, .compare-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; min-width: 560px; }
+.service-table th, .compare-table th { text-align: left; font-weight: 500; font-size: 0.8125rem; letter-spacing: 0.02em; color: var(--forest); background: var(--cream); padding: 0.875rem 1.125rem; border-bottom: 0.5px solid var(--ink-12); }
+.service-table td, .compare-table td { padding: 0.875rem 1.125rem; border-bottom: 0.5px solid var(--ink-12); color: var(--ink-70); vertical-align: top; }
+.service-table tr:last-child td, .compare-table tr:last-child td { border-bottom: none; }
+.td-service-name { font-weight: 500; color: var(--ink) !important; }
+.td-price { font-family: var(--serif); font-size: 1.0625rem; color: var(--forest) !important; }
+.compare-table td:not(:first-child), .compare-table th:not(:first-child) { text-align: center; }
+.compare-table td:not(:first-child) { color: var(--green-m); font-weight: 600; }
+.compare-table td:first-child { color: var(--ink); }
+.compare-table .compare-vip { background: var(--green-w); }
+.compare-table th.compare-vip { background: var(--forest); color: var(--cream); }
+
+/* Homepage stats card */
+.stats-card { background: var(--white); border: 0.5px solid var(--ink-12); border-radius: 18px; padding: 0.5rem 1.75rem; box-shadow: var(--shadow-md); }
+.stats-card-row { display: flex; align-items: baseline; gap: 1rem; padding: 1.125rem 0; border-bottom: 0.5px solid var(--ink-12); }
+.stats-card-row:last-child { border-bottom: none; }
+.stats-card-num { font-family: var(--serif); font-size: 2rem; line-height: 1; color: var(--forest); min-width: 5.5rem; }
+.stats-card-label { font-size: 0.9375rem; color: var(--ink-70); }
+
+/* FAQ groups */
+.faq-section + .faq-section { margin-top: 3rem; }
+.faq-section-title { font-size: 1.5rem; margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 0.5px solid var(--ink-12); }

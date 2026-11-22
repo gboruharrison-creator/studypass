@@ -81,6 +81,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://studypass.co/legalization</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://studypass.co/blog/cv-europass</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>

@@ -39,7 +39,7 @@
           '<div class="nav-dropdown-menu">' +
             '<a href="/cv">Europass CV</a>' +
             '<a href="/guide">Guides</a>' +
-            '<a href="/contact">Translation Coordination</a>' +
+            '<a href="/legalization">Legalization &amp; Translation</a>' +
           '</div>' +
         '</div>' +
         '<a href="/about">About</a>' +
@@ -69,7 +69,7 @@
         '<span class="nav-overlay-group">Documents &amp; CV</span>' +
         '<a href="/cv">Europass CV</a>' +
         '<a href="/guide">Guides</a>' +
-        '<a href="/contact">Translation Coordination</a>' +
+        '<a href="/legalization">Legalization &amp; Translation</a>' +
         '<span class="nav-overlay-group">More</span>' +
         '<a href="/about">About</a>' +
         '<a href="/faq">FAQ</a>' +
@@ -105,6 +105,7 @@
             '<a href="/coming-to-italy">Coming to Italy</a>' +
             '<a href="/living-in-italy">Living in Italy</a>' +
             '<a href="/cv">Documents</a>' +
+            '<a href="/legalization">Legalization</a>' +
             '<a href="/about">About</a>' +
             '<a href="/faq">FAQ</a>' +
             '<a href="/contact">Contact</a>' +
