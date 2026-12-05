@@ -501,9 +501,9 @@ function sendFormToWhatsApp(form) {
       '<div id="sp-accent"></div>' +
       '<button id="sp-close" aria-label="Close">×</button>' +
       '<div id="sp-body">' +
-        '<h3>Free: The 2026/27 Italy Deadline Calendar</h3>' +
+        '<h3>Free: The 2027/28 Italy Deadline Calendar</h3>' +
         '<p class="sp-sub">Every deadline immigrants in Italy need — Universitaly, CIMEA, DSU, visa, permesso. One page, free, sent straight to your WhatsApp.</p>' +
-        '<a id="sp-wa-cta" target="_blank" rel="noopener" href="' + spWaLink('Hi StudyPass, please send me the free 2026/27 Italy deadline calendar.') + '">Send it to me on WhatsApp &rarr;</a>' +
+        '<a id="sp-wa-cta" target="_blank" rel="noopener" href="' + spWaLink('Hi StudyPass, please send me the free 2027/28 Italy deadline calendar.') + '">Send it to me on WhatsApp &rarr;</a>' +
         '<p class="sp-note">Opens WhatsApp with a message ready &mdash; just press send.</p>' +
       '</div>' +
     '</div>';
